@@ -1,0 +1,13 @@
+cryptography==50.0.0
+customtkinter==6.0.0
+pillow==12.3.0
+pyinstaller==6.22.2
+pyinstaller-hooks-contrib==2026.6
+darkdetect==0.8.0
+packaging==26.3
+cffi==2.1.1
+pycparser==3.0
+altgraph==0.17.5
+pefile==2024.8.26
+pywin32-ctypes==0.2.3
+setuptools==84.0.0

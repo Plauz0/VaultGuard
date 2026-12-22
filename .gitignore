@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+_build/
+dist/
+*.spec
+vault.vg
+vault.json
+secret.key
+backups/
+*.csv
+*.log
+.env*
